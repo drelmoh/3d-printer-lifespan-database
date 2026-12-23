@@ -1,0 +1,25 @@
+# Flashforge
+
+[All companies](../COMPANIES.md)
+
+| Printer | Average lifespan (hours) | Type | Lifespan sources | Listed in |
+|---|---|---|---|---|
+| AD5X | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Adventurer 3 | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json)<br>[Cura definition](https://github.com/Ultimaker/Cura/blob/8169ee22b0a4a6d7b9c740586c6d35ada726cca4/resources/definitions/flashforge_adventurer3.def.json) |
+| Adventurer 3C | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [Cura definition](https://github.com/Ultimaker/Cura/blob/8169ee22b0a4a6d7b9c740586c6d35ada726cca4/resources/definitions/flashforge_adventurer3c.def.json) |
+| Adventurer 4 | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json)<br>[Cura definition](https://github.com/Ultimaker/Cura/blob/8169ee22b0a4a6d7b9c740586c6d35ada726cca4/resources/definitions/flashforge_adventurer4.def.json) |
+| Adventurer 4 Lite | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [Cura definition](https://github.com/Ultimaker/Cura/blob/8169ee22b0a4a6d7b9c740586c6d35ada726cca4/resources/definitions/flashforge_adventurer4lite.def.json) |
+| Adventurer 5M | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Adventurer 5M Pro | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Adventurer A5 | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Artemis | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Creator 2X | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [Marlin configuration](https://github.com/MarlinFirmware/Configurations/tree/1056533cd1fbeb71f13e3539362d188b52a12c36/config/examples/FlashForge/Creator%202X) |
+| Creator 5 | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Creator 5 Pro | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Creator Pro | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [Marlin configuration](https://github.com/MarlinFirmware/Configurations/tree/1056533cd1fbeb71f13e3539362d188b52a12c36/config/examples/FlashForge/CreatorPro) |
+| Creator Pro 2 | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) |  |
+| Dreamer NX | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [Cura definition](https://github.com/Ultimaker/Cura/blob/8169ee22b0a4a6d7b9c740586c6d35ada726cca4/resources/definitions/flashforge_dreamer_nx.def.json) |
+| Guider 2s | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Guider 3 Ultra | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Guider 4 | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
+| Guider 4 Pro | ~7,500 | Estimate | [Average of the 5,000 to 10,000 hour range](../METHOD.md#estimates) | [OrcaSlicer profile](https://github.com/SoftFever/OrcaSlicer/blob/c59fa83fc86e6d67284565c9e4c844ce3b685d20/resources/profiles/Flashforge.json) |
